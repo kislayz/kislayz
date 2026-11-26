@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @kislayz
 - 👀 I’m interested in volleyball
-- 🌱 I’m currently learning in 8 klass
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me ...
 
